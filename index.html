@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>W3.CSS Template</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Karma", sans-serif}
+.w3-bar-block .w3-bar-item {padding:20px}
+
+.food-img {
+  width: 100%;
+  height: 250px; 
+  object-fit: cover;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left" 
+     style="display:none;z-index:2;width:40%;min-width:300px" 
+     id="mySidebar">
+
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button">Cerrar menú</a>
+  
+  <a href="contactos.html" onclick="w3_close()" class="w3-bar-item w3-button">Contactos</a>
+
+</nav>
+
+<div class="w3-top">
+  <div class="w3-white w3-xlarge" style="max-width:1200px;margin:auto">
+    <div class="w3-button w3-padding-16 w3-left" onclick="w3_open()">☰</div>
+    <div class="w3-center w3-padding-16">TIPO DE PLATILLOS</div>
+  </div>
+</div>
+
+<div class="w3-main w3-content w3-padding" style="max-width:1200px;margin-top:100px">
+
+  <div class="w3-row-padding w3-padding-16 w3-center">
+
+    <div class="w3-third">
+      <a href="ITALIANA.html">
+        <img src="ITALIANA.jpeg" class="food-img">
+      </a>
+      <h3>Comida Italiana</h3>
+      <p>Sabores tradicionales con pasta, pizza y especias mediterráneas.</p>
+    </div>
+
+    <div class="w3-third">
+      <a href="MEXICANA.html">
+        <img src="MEXICANA.jpg" class="food-img">
+      </a>
+      <h3>Comida Mexicana</h3>
+      <p>Platillos llenos de color, picante y tradición cultural.</p>
+    </div>
+
+    <div class="w3-third">
+      <a href="COREANA.html">
+        <img src="COREANA.jpg" class="food-img">
+      </a>
+      <h3>Comida Coreana</h3>
+      <p>Cocina equilibrada con sabores intensos y variedad de fermentados.</p>
+    </div>
+
+  </div>
+
+  <!-- FILA 2 – 3 imágenes -->
+  <div class="w3-row-padding w3-padding-16 w3-center">
+
+    <div class="w3-third">
+      <a href="FRANCESA.html">
+        <img src="FRANCESA.jpg" class="food-img">
+      </a>
+      <h3>Comida Francesa</h3>
+      <p>Gastronomía elegante con técnicas finas y postres icónicos.</p>
+    </div>
+
+    <div class="w3-third">
+      <a href="CHINA.html">
+        <img src="CHINA.jpg" class="food-img">
+      </a>
+      <h3>Comida China</h3>
+      <p>Mezcla de sabores dulces, salados y agridulces con gran variedad regional.</p>
+    </div>
+
+    <div class="w3-third">
+      <a href="ESTADOUNIDENSE.html">
+        <img src="ESTADOUNIDENSE.jpg" class="food-img">
+      </a>
+      <h3>Comida Estadounidense</h3>
+      <p>Platos clásicos como hamburguesas, BBQ y comida estilo casero.</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+}
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+</script>
+
+</body>
+</html>
